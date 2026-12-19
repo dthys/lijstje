@@ -1,6 +1,6 @@
 {
- "versionCode": 12,
- "versionName": "1.11",
- "notes": "Ondertitels, Afspelen zoals Netflix, laatste TV onthouden, dubbeltik om te spoelen",
+ "versionCode": 13,
+ "versionName": "1.12",
+ "notes": "Ondertitels uit de torrent zelf worden nu ook gebruikt",
  "url": "https://dthys.github.io/lijstje/torrio/Torrio.apk"
 }
