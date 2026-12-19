@@ -1,6 +1,6 @@
 {
- "versionCode": 15,
- "versionName": "1.14",
- "notes": "Films starten veel sneller, pop-up weg",
+ "versionCode": 16,
+ "versionName": "1.15",
+ "notes": "Afspelen start sneller: voorladen op de filmpagina, meer peers (PEX, uTP, versleuteling, open poort)",
  "url": "https://dthys.github.io/lijstje/torrio/Torrio.apk"
 }
