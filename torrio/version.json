@@ -1,6 +1,6 @@
 {
- "versionCode": 16,
- "versionName": "1.15",
- "notes": "Afspelen start sneller: voorladen op de filmpagina, meer peers (PEX, uTP, versleuteling, open poort)",
+ "versionCode": 17,
+ "versionName": "1.16",
+ "notes": "Casten via Chromecast met A−/A+ voor de grootte van de ondertitels op de TV",
  "url": "https://dthys.github.io/lijstje/torrio/Torrio.apk"
 }
