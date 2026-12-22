@@ -1,6 +1,6 @@
 {
- "versionCode": 41,
- "versionName": "1.40",
- "notes": "Tv blijft spelen terwijl je iets anders doet op je gsm, en je plek klopt beter",
+ "versionCode": 43,
+ "versionName": "1.42",
+ "notes": "Volgende aflevering start altijd vanzelf, automatische reservekopie en fouten worden vanzelf gemeld",
  "url": "https://dthys.github.io/lijstje/torrio/Torrio.apk"
 }
