@@ -1,6 +1,6 @@
 {
- "versionCode": 53,
- "versionName": "1.52",
- "notes": "Valt een torrent stil tijdens het kijken, dan zoekt Torrio zelf een andere en gaat verder op dezelfde plek, op gsm en tv. Betere foutmeldingen.",
+ "versionCode": 54,
+ "versionName": "1.53",
+ "notes": "WMV-video's flikkeren niet meer: Torrio kiest liever een ander formaat, en opent ze anders vanzelf in VLC.",
  "url": "https://dthys.github.io/lijstje/torrio/Torrio.apk"
 }
