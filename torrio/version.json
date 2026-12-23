@@ -1,6 +1,6 @@
 {
- "versionCode": 52,
- "versionName": "1.51",
- "notes": "Volumeknoppen van je gsm regelen de tv. Intro overslaan op tv. Slaaptimer. Ondertitels gelijkzetten op tv.",
+ "versionCode": 53,
+ "versionName": "1.52",
+ "notes": "Valt een torrent stil tijdens het kijken, dan zoekt Torrio zelf een andere en gaat verder op dezelfde plek, op gsm en tv. Betere foutmeldingen.",
  "url": "https://dthys.github.io/lijstje/torrio/Torrio.apk"
 }
