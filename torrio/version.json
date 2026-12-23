@@ -1,6 +1,6 @@
 {
- "versionCode": 54,
- "versionName": "1.53",
- "notes": "WMV-video's flikkeren niet meer: Torrio kiest liever een ander formaat, en opent ze anders vanzelf in VLC.",
+ "versionCode": 55,
+ "versionName": "1.54",
+ "notes": "VR: twee keer kort drukken zet het midden waar je kijkt. Puntje en VR uit verdwijnen als je ze niet nodig hebt.",
  "url": "https://dthys.github.io/lijstje/torrio/Torrio.apk"
 }
